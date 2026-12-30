@@ -113,3 +113,5 @@ td:first-child, th:first-child { white-space: nowrap; }
 .pill.prog { background: var(--wip-bg); color: var(--wip); }
 .pill.no { background: var(--bad-bg); color: var(--bad); }
 .caption { margin-top: 24px; }
+
+/* rebuild trigger */
